@@ -4,18 +4,18 @@
     {
       "id": "cms",
       "name": "CMS adapter",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "apiVersion": 1,
-      "url": "https://raw.githubusercontent.com/wayforge/icinema-plugins/d9b8c07ef05d9de988f4f34a6f50126d731a2081/cms.js",
-      "sha256": "40ab66cef7cfd24be67bb54c2bf25e4f1fb4259edc3f77b8b529bee4bf6de1bf"
+      "url": "https://raw.githubusercontent.com/wayforge/icinema-plugins/f7e1e3e0bcee698d7786ff28a50a4a7685eed180/cms.js",
+      "sha256": "1ced49156f532d1a3830d5a1fcf969b41d016435ef1dfea8c6f91c893299bc60"
     },
     {
       "id": "update-probe",
       "name": "Update diagnostic (not a content source)",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "apiVersion": 1,
-      "url": "https://raw.githubusercontent.com/wayforge/icinema-plugins/d9b8c07ef05d9de988f4f34a6f50126d731a2081/diagnostics/update-probe.js",
-      "sha256": "afaf5872d3c96305205849ff7493dc89f966a18dacc4a21a45d109fc7ea1ff91"
+      "url": "https://raw.githubusercontent.com/wayforge/icinema-plugins/f7e1e3e0bcee698d7786ff28a50a4a7685eed180/diagnostics/update-probe.js",
+      "sha256": "865b8a1de63ffe62d5eff9efb5b0b548861a2ccb92bc7f99ba6713552e2df879"
     }
   ]
 }
