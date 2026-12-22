@@ -2,13 +2,13 @@
 var plugin = {
     key: 'cms',
     apiVersion: 1,
-    version: '1.0.1',
+    version: '1.0.2',
     request: function (op, args) {
         var q = { ac: op === 'categories' ? 'list' : 'detail' };
         if (op === 'categories') q.t = '0';
         else {
             q.pg = String(args.page || 1);
-            q.limit = '5';
+            q.limit = '6';
             if (op === 'search') q.wd = args.keyword;
             if (op === 'browse' && args.categoryId != null) q.t = args.categoryId;
             if (op === 'detail' || op === 'resolve') q.ids = args.id;
